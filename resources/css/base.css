@@ -443,9 +443,9 @@ a:hover, a:focus {
    in der dieses Theme Personennamen führt — siehe .wt-chart-box-name.
    Weil --fa-primary und --fa-link-hover in Hell, Sepia und Bordeaux
    zusammenfallen, trägt die Unterstreichung die Hover-Rückmeldung. */
-.wt-facts-table :is(.wt-sex-m, .wt-sex-f, .wt-sex-u, .wt-sex-x) > td a {
+/*.wt-facts-table :is(.wt-sex-m, .wt-sex-f, .wt-sex-u, .wt-sex-x) > td a {
   color: var(--fa-primary);
-}
+}*/
 
 .wt-facts-table :is(.wt-sex-m, .wt-sex-f, .wt-sex-u, .wt-sex-x) > td a:hover {
   color: var(--fa-link-hover);
